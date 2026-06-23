@@ -1,4 +1,4 @@
-# Hi there 👋, I'm [Your Name]
+# Hi there 👋, I'm Shaunak
 
 <div align="center">
 
@@ -16,7 +16,7 @@ Passionate about building impactful projects, exploring AI, and continuously lea
 - 💻 Web Developer
 - 🔒 Cybersecurity Enthusiast
 - 🎮 Game Developer & Tester
-- 🤖 Exploring Artificial Intelligence and Machine Learning
+- 🤖 Exploring Artificial Intelligence and Data Science
 - 🏆 Hackathon Finalist
 - 🌱 Constantly learning and improving my technical skills
 - ⚡ I enjoy solving real-world problems through technology
